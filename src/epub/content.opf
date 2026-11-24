@@ -59,7 +59,7 @@
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://archive.org/details/mysteryyellowro01lerogoog</dc:source>
 		<dc:source>https://catalog.hathitrust.org/Record/100325085</dc:source>
-		<meta property="schema:wordCount">73826</meta>
+		<meta property="schema:wordCount">73814</meta>
 		<meta property="schema:educationalLevel">71.34</meta>
 		<link href="https://en.wikipedia.org/wiki/The_Mystery_of_the_Yellow_Room" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
